@@ -1,2 +1,2 @@
 # Hoofprint
-A livestock management app.
+A livestock data tracker I am building with Next.JS.

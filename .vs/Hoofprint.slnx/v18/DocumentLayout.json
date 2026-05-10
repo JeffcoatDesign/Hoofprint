@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Projects\\Hoofprint\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5515DBFA-5DC3-D141-25DB-C30ABAB296C3}|Hoofprint.esproj|f:\\projects\\hoofprint\\hoofprint\\lib\\supabase.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{5515DBFA-5DC3-D141-25DB-C30ABAB296C3}|Hoofprint.esproj|solutionrelative:hoofprint\\lib\\supabase.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "supabase.ts",
+              "DocumentMoniker": "F:\\Projects\\Hoofprint\\hoofprint\\lib\\supabase.ts",
+              "RelativeDocumentMoniker": "hoofprint\\lib\\supabase.ts",
+              "ToolTip": "F:\\Projects\\Hoofprint\\hoofprint\\lib\\supabase.ts",
+              "RelativeToolTip": "hoofprint\\lib\\supabase.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-05-10T02:22:49.742Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

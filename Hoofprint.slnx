@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Hoofprint.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
